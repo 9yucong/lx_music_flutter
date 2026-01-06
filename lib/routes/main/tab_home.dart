@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:lx_music_flutter/music_sdk/model/wy_search_response_entity.dart';
-import 'package:lx_music_flutter/music_sdk/wy/wy_test_api.dart';
+import 'package:lx_music_flutter/music_sdk/wy/model/wy_search_response_entity.dart';
+import 'package:lx_music_flutter/music_sdk/wy/wy_api.dart';
 
 class TabHomePage extends StatefulWidget {
   const TabHomePage({super.key});
@@ -24,7 +24,7 @@ class _TabHomePageState extends State<TabHomePage> {
   }
 
   _searchMusic(String key) async {
-    WyTestApi wyTestApi = WyTestApi();
+    WyApi wyTestApi = WyApi();
     _musicList = await wyTestApi.searchMusic(key);
     setState(() {
       _musicList = _musicList;

@@ -3,7 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:provider/provider.dart';
 
 import 'common/global.dart';
-import 'music_sdk/wy/wy_test_api.dart';
+import 'music_sdk/wy/wy_api.dart';
 import 'routes/main/route_main.dart';
 import 'routes/route_playlist_detail.dart';
 
@@ -31,11 +31,11 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
-        title: 'Lx音乐',
-        theme: ThemeData(
-          primarySwatch: Colors.blue,
-        ),
-        routerConfig: _routerConfig,
-      );
+      title: 'Lx音乐',
+      theme: ThemeData(
+        primarySwatch: Colors.blue,
+      ),
+      routerConfig: _routerConfig,
+    );
   }
 }

@@ -1,12 +1,12 @@
-
 import 'package:lx_music_flutter/generated/json/base/json_convert_content.dart';
-import 'package:lx_music_flutter/music_sdk/model/wy_search_response_entity.dart';
+import 'package:lx_music_flutter/music_sdk/wy/model/wy_search_response_entity.dart';
 
 WySearchResponseEntity $WySearchResponseEntityFromJson(
     Map<String, dynamic> json) {
-  final WySearchResponseEntity wySearchResponseEntity = WySearchResponseEntity();
-  final WySearchResponseResult? result = jsonConvert.convert<
-      WySearchResponseResult>(json['result']);
+  final WySearchResponseEntity wySearchResponseEntity =
+      WySearchResponseEntity();
+  final WySearchResponseResult? result =
+      jsonConvert.convert<WySearchResponseResult>(json['result']);
   if (result != null) {
     wySearchResponseEntity.result = result;
   }
@@ -38,16 +38,17 @@ extension WySearchResponseEntityExtension on WySearchResponseEntity {
 
 WySearchResponseResult $WySearchResponseResultFromJson(
     Map<String, dynamic> json) {
-  final WySearchResponseResult wySearchResponseResult = WySearchResponseResult();
+  final WySearchResponseResult wySearchResponseResult =
+      WySearchResponseResult();
   final dynamic searchQcReminder = json['searchQcReminder'];
   if (searchQcReminder != null) {
     wySearchResponseResult.searchQcReminder = searchQcReminder;
   }
-  final List<WySearchResponseResultSongs>? songs = (json['songs'] as List<
-      dynamic>?)?.map(
-          (e) =>
-      jsonConvert.convert<WySearchResponseResultSongs>(
-          e) as WySearchResponseResultSongs).toList();
+  final List<WySearchResponseResultSongs>? songs =
+      (json['songs'] as List<dynamic>?)
+          ?.map((e) => jsonConvert.convert<WySearchResponseResultSongs>(e)
+              as WySearchResponseResultSongs)
+          .toList();
   if (songs != null) {
     wySearchResponseResult.songs = songs;
   }
@@ -82,7 +83,8 @@ extension WySearchResponseResultExtension on WySearchResponseResult {
 
 WySearchResponseResultSongs $WySearchResponseResultSongsFromJson(
     Map<String, dynamic> json) {
-  final WySearchResponseResultSongs wySearchResponseResultSongs = WySearchResponseResultSongs();
+  final WySearchResponseResultSongs wySearchResponseResultSongs =
+      WySearchResponseResultSongs();
   final String? name = jsonConvert.convert<String>(json['name']);
   if (name != null) {
     wySearchResponseResultSongs.name = name;
@@ -100,16 +102,15 @@ WySearchResponseResultSongs $WySearchResponseResultSongsFromJson(
     wySearchResponseResultSongs.t = t;
   }
   final List<WySearchResponseResultSongsAr>? ar = (json['ar'] as List<dynamic>?)
-      ?.map(
-          (e) =>
-      jsonConvert.convert<WySearchResponseResultSongsAr>(
-          e) as WySearchResponseResultSongsAr)
+      ?.map((e) => jsonConvert.convert<WySearchResponseResultSongsAr>(e)
+          as WySearchResponseResultSongsAr)
       .toList();
   if (ar != null) {
     wySearchResponseResultSongs.ar = ar;
   }
-  final List<String>? alia = (json['alia'] as List<dynamic>?)?.map(
-          (e) => jsonConvert.convert<String>(e) as String).toList();
+  final List<String>? alia = (json['alia'] as List<dynamic>?)
+      ?.map((e) => jsonConvert.convert<String>(e) as String)
+      .toList();
   if (alia != null) {
     wySearchResponseResultSongs.alia = alia;
   }
@@ -141,8 +142,8 @@ WySearchResponseResultSongs $WySearchResponseResultSongsFromJson(
   if (cf != null) {
     wySearchResponseResultSongs.cf = cf;
   }
-  final WySearchResponseResultSongsAl? al = jsonConvert.convert<
-      WySearchResponseResultSongsAl>(json['al']);
+  final WySearchResponseResultSongsAl? al =
+      jsonConvert.convert<WySearchResponseResultSongsAl>(json['al']);
   if (al != null) {
     wySearchResponseResultSongs.al = al;
   }
@@ -150,23 +151,23 @@ WySearchResponseResultSongs $WySearchResponseResultSongsFromJson(
   if (dt != null) {
     wySearchResponseResultSongs.dt = dt;
   }
-  final WySearchResponseResultSongsH? h = jsonConvert.convert<
-      WySearchResponseResultSongsH>(json['h']);
+  final WySearchResponseResultSongsH? h =
+      jsonConvert.convert<WySearchResponseResultSongsH>(json['h']);
   if (h != null) {
     wySearchResponseResultSongs.h = h;
   }
-  final WySearchResponseResultSongsM? m = jsonConvert.convert<
-      WySearchResponseResultSongsM>(json['m']);
+  final WySearchResponseResultSongsM? m =
+      jsonConvert.convert<WySearchResponseResultSongsM>(json['m']);
   if (m != null) {
     wySearchResponseResultSongs.m = m;
   }
-  final WySearchResponseResultSongsL? l = jsonConvert.convert<
-      WySearchResponseResultSongsL>(json['l']);
+  final WySearchResponseResultSongsL? l =
+      jsonConvert.convert<WySearchResponseResultSongsL>(json['l']);
   if (l != null) {
     wySearchResponseResultSongs.l = l;
   }
-  final WySearchResponseResultSongsSq? sq = jsonConvert.convert<
-      WySearchResponseResultSongsSq>(json['sq']);
+  final WySearchResponseResultSongsSq? sq =
+      jsonConvert.convert<WySearchResponseResultSongsSq>(json['sq']);
   if (sq != null) {
     wySearchResponseResultSongs.sq = sq;
   }
@@ -194,8 +195,8 @@ WySearchResponseResultSongs $WySearchResponseResultSongsFromJson(
   if (ftype != null) {
     wySearchResponseResultSongs.ftype = ftype;
   }
-  final List<dynamic>? rtUrls = (json['rtUrls'] as List<dynamic>?)?.map(
-          (e) => e).toList();
+  final List<dynamic>? rtUrls =
+      (json['rtUrls'] as List<dynamic>?)?.map((e) => e).toList();
   if (rtUrls != null) {
     wySearchResponseResultSongs.rtUrls = rtUrls;
   }
@@ -215,8 +216,8 @@ WySearchResponseResultSongs $WySearchResponseResultSongsFromJson(
   if (mark != null) {
     wySearchResponseResultSongs.mark = mark;
   }
-  final int? originCoverType = jsonConvert.convert<int>(
-      json['originCoverType']);
+  final int? originCoverType =
+      jsonConvert.convert<int>(json['originCoverType']);
   if (originCoverType != null) {
     wySearchResponseResultSongs.originCoverType = originCoverType;
   }
@@ -276,13 +277,14 @@ WySearchResponseResultSongs $WySearchResponseResultSongsFromJson(
   if (publishTime != null) {
     wySearchResponseResultSongs.publishTime = publishTime;
   }
-  final List<String>? tns = (json['tns'] as List<dynamic>?)?.map(
-          (e) => jsonConvert.convert<String>(e) as String).toList();
+  final List<String>? tns = (json['tns'] as List<dynamic>?)
+      ?.map((e) => jsonConvert.convert<String>(e) as String)
+      .toList();
   if (tns != null) {
     wySearchResponseResultSongs.tns = tns;
   }
-  final WySearchResponseResultSongsPrivilege? privilege = jsonConvert.convert<
-      WySearchResponseResultSongsPrivilege>(json['privilege']);
+  final WySearchResponseResultSongsPrivilege? privilege = jsonConvert
+      .convert<WySearchResponseResultSongsPrivilege>(json['privilege']);
   if (privilege != null) {
     wySearchResponseResultSongs.privilege = privilege;
   }
@@ -445,7 +447,8 @@ extension WySearchResponseResultSongsExtension on WySearchResponseResultSongs {
 
 WySearchResponseResultSongsAr $WySearchResponseResultSongsArFromJson(
     Map<String, dynamic> json) {
-  final WySearchResponseResultSongsAr wySearchResponseResultSongsAr = WySearchResponseResultSongsAr();
+  final WySearchResponseResultSongsAr wySearchResponseResultSongsAr =
+      WySearchResponseResultSongsAr();
   final int? id = jsonConvert.convert<int>(json['id']);
   if (id != null) {
     wySearchResponseResultSongsAr.id = id;
@@ -454,13 +457,14 @@ WySearchResponseResultSongsAr $WySearchResponseResultSongsArFromJson(
   if (name != null) {
     wySearchResponseResultSongsAr.name = name;
   }
-  final List<String>? tns = (json['tns'] as List<dynamic>?)?.map(
-          (e) => jsonConvert.convert<String>(e) as String).toList();
+  final List<String>? tns = (json['tns'] as List<dynamic>?)
+      ?.map((e) => jsonConvert.convert<String>(e) as String)
+      .toList();
   if (tns != null) {
     wySearchResponseResultSongsAr.tns = tns;
   }
-  final List<dynamic>? alias = (json['alias'] as List<dynamic>?)?.map(
-          (e) => e).toList();
+  final List<dynamic>? alias =
+      (json['alias'] as List<dynamic>?)?.map((e) => e).toList();
   if (alias != null) {
     wySearchResponseResultSongsAr.alias = alias;
   }
@@ -477,7 +481,8 @@ Map<String, dynamic> $WySearchResponseResultSongsArToJson(
   return data;
 }
 
-extension WySearchResponseResultSongsArExtension on WySearchResponseResultSongsAr {
+extension WySearchResponseResultSongsArExtension
+    on WySearchResponseResultSongsAr {
   WySearchResponseResultSongsAr copyWith({
     int? id,
     String? name,
@@ -494,7 +499,8 @@ extension WySearchResponseResultSongsArExtension on WySearchResponseResultSongsA
 
 WySearchResponseResultSongsAl $WySearchResponseResultSongsAlFromJson(
     Map<String, dynamic> json) {
-  final WySearchResponseResultSongsAl wySearchResponseResultSongsAl = WySearchResponseResultSongsAl();
+  final WySearchResponseResultSongsAl wySearchResponseResultSongsAl =
+      WySearchResponseResultSongsAl();
   final int? id = jsonConvert.convert<int>(json['id']);
   if (id != null) {
     wySearchResponseResultSongsAl.id = id;
@@ -507,8 +513,8 @@ WySearchResponseResultSongsAl $WySearchResponseResultSongsAlFromJson(
   if (picUrl != null) {
     wySearchResponseResultSongsAl.picUrl = picUrl;
   }
-  final List<dynamic>? tns = (json['tns'] as List<dynamic>?)?.map(
-          (e) => e).toList();
+  final List<dynamic>? tns =
+      (json['tns'] as List<dynamic>?)?.map((e) => e).toList();
   if (tns != null) {
     wySearchResponseResultSongsAl.tns = tns;
   }
@@ -535,7 +541,8 @@ Map<String, dynamic> $WySearchResponseResultSongsAlToJson(
   return data;
 }
 
-extension WySearchResponseResultSongsAlExtension on WySearchResponseResultSongsAl {
+extension WySearchResponseResultSongsAlExtension
+    on WySearchResponseResultSongsAl {
   WySearchResponseResultSongsAl copyWith({
     int? id,
     String? name,
@@ -556,7 +563,8 @@ extension WySearchResponseResultSongsAlExtension on WySearchResponseResultSongsA
 
 WySearchResponseResultSongsH $WySearchResponseResultSongsHFromJson(
     Map<String, dynamic> json) {
-  final WySearchResponseResultSongsH wySearchResponseResultSongsH = WySearchResponseResultSongsH();
+  final WySearchResponseResultSongsH wySearchResponseResultSongsH =
+      WySearchResponseResultSongsH();
   final int? br = jsonConvert.convert<int>(json['br']);
   if (br != null) {
     wySearchResponseResultSongsH.br = br;
@@ -591,7 +599,8 @@ Map<String, dynamic> $WySearchResponseResultSongsHToJson(
   return data;
 }
 
-extension WySearchResponseResultSongsHExtension on WySearchResponseResultSongsH {
+extension WySearchResponseResultSongsHExtension
+    on WySearchResponseResultSongsH {
   WySearchResponseResultSongsH copyWith({
     int? br,
     int? fid,
@@ -610,7 +619,8 @@ extension WySearchResponseResultSongsHExtension on WySearchResponseResultSongsH 
 
 WySearchResponseResultSongsM $WySearchResponseResultSongsMFromJson(
     Map<String, dynamic> json) {
-  final WySearchResponseResultSongsM wySearchResponseResultSongsM = WySearchResponseResultSongsM();
+  final WySearchResponseResultSongsM wySearchResponseResultSongsM =
+      WySearchResponseResultSongsM();
   final int? br = jsonConvert.convert<int>(json['br']);
   if (br != null) {
     wySearchResponseResultSongsM.br = br;
@@ -645,7 +655,8 @@ Map<String, dynamic> $WySearchResponseResultSongsMToJson(
   return data;
 }
 
-extension WySearchResponseResultSongsMExtension on WySearchResponseResultSongsM {
+extension WySearchResponseResultSongsMExtension
+    on WySearchResponseResultSongsM {
   WySearchResponseResultSongsM copyWith({
     int? br,
     int? fid,
@@ -664,7 +675,8 @@ extension WySearchResponseResultSongsMExtension on WySearchResponseResultSongsM 
 
 WySearchResponseResultSongsL $WySearchResponseResultSongsLFromJson(
     Map<String, dynamic> json) {
-  final WySearchResponseResultSongsL wySearchResponseResultSongsL = WySearchResponseResultSongsL();
+  final WySearchResponseResultSongsL wySearchResponseResultSongsL =
+      WySearchResponseResultSongsL();
   final int? br = jsonConvert.convert<int>(json['br']);
   if (br != null) {
     wySearchResponseResultSongsL.br = br;
@@ -699,7 +711,8 @@ Map<String, dynamic> $WySearchResponseResultSongsLToJson(
   return data;
 }
 
-extension WySearchResponseResultSongsLExtension on WySearchResponseResultSongsL {
+extension WySearchResponseResultSongsLExtension
+    on WySearchResponseResultSongsL {
   WySearchResponseResultSongsL copyWith({
     int? br,
     int? fid,
@@ -718,7 +731,8 @@ extension WySearchResponseResultSongsLExtension on WySearchResponseResultSongsL 
 
 WySearchResponseResultSongsSq $WySearchResponseResultSongsSqFromJson(
     Map<String, dynamic> json) {
-  final WySearchResponseResultSongsSq wySearchResponseResultSongsSq = WySearchResponseResultSongsSq();
+  final WySearchResponseResultSongsSq wySearchResponseResultSongsSq =
+      WySearchResponseResultSongsSq();
   final int? br = jsonConvert.convert<int>(json['br']);
   if (br != null) {
     wySearchResponseResultSongsSq.br = br;
@@ -753,7 +767,8 @@ Map<String, dynamic> $WySearchResponseResultSongsSqToJson(
   return data;
 }
 
-extension WySearchResponseResultSongsSqExtension on WySearchResponseResultSongsSq {
+extension WySearchResponseResultSongsSqExtension
+    on WySearchResponseResultSongsSq {
   WySearchResponseResultSongsSq copyWith({
     int? br,
     int? fid,
@@ -770,9 +785,11 @@ extension WySearchResponseResultSongsSqExtension on WySearchResponseResultSongsS
   }
 }
 
-WySearchResponseResultSongsPrivilege $WySearchResponseResultSongsPrivilegeFromJson(
-    Map<String, dynamic> json) {
-  final WySearchResponseResultSongsPrivilege wySearchResponseResultSongsPrivilege = WySearchResponseResultSongsPrivilege();
+WySearchResponseResultSongsPrivilege
+    $WySearchResponseResultSongsPrivilegeFromJson(Map<String, dynamic> json) {
+  final WySearchResponseResultSongsPrivilege
+      wySearchResponseResultSongsPrivilege =
+      WySearchResponseResultSongsPrivilege();
   final int? id = jsonConvert.convert<int>(json['id']);
   if (id != null) {
     wySearchResponseResultSongsPrivilege.id = id;
@@ -845,13 +862,13 @@ WySearchResponseResultSongsPrivilege $WySearchResponseResultSongsPrivilegeFromJs
   if (maxBrLevel != null) {
     wySearchResponseResultSongsPrivilege.maxBrLevel = maxBrLevel;
   }
-  final String? playMaxBrLevel = jsonConvert.convert<String>(
-      json['playMaxBrLevel']);
+  final String? playMaxBrLevel =
+      jsonConvert.convert<String>(json['playMaxBrLevel']);
   if (playMaxBrLevel != null) {
     wySearchResponseResultSongsPrivilege.playMaxBrLevel = playMaxBrLevel;
   }
-  final String? downloadMaxBrLevel = jsonConvert.convert<String>(
-      json['downloadMaxBrLevel']);
+  final String? downloadMaxBrLevel =
+      jsonConvert.convert<String>(json['downloadMaxBrLevel']);
   if (downloadMaxBrLevel != null) {
     wySearchResponseResultSongsPrivilege.downloadMaxBrLevel =
         downloadMaxBrLevel;
@@ -872,9 +889,10 @@ WySearchResponseResultSongsPrivilege $WySearchResponseResultSongsPrivilegeFromJs
   if (rscl != null) {
     wySearchResponseResultSongsPrivilege.rscl = rscl;
   }
-  final WySearchResponseResultSongsPrivilegeFreeTrialPrivilege? freeTrialPrivilege = jsonConvert
-      .convert<WySearchResponseResultSongsPrivilegeFreeTrialPrivilege>(
-      json['freeTrialPrivilege']);
+  final WySearchResponseResultSongsPrivilegeFreeTrialPrivilege?
+      freeTrialPrivilege = jsonConvert
+          .convert<WySearchResponseResultSongsPrivilegeFreeTrialPrivilege>(
+              json['freeTrialPrivilege']);
   if (freeTrialPrivilege != null) {
     wySearchResponseResultSongsPrivilege.freeTrialPrivilege =
         freeTrialPrivilege;
@@ -883,13 +901,12 @@ WySearchResponseResultSongsPrivilege $WySearchResponseResultSongsPrivilegeFromJs
   if (rightSource != null) {
     wySearchResponseResultSongsPrivilege.rightSource = rightSource;
   }
-  final List<
-      WySearchResponseResultSongsPrivilegeChargeInfoList>? chargeInfoList = (json['chargeInfoList'] as List<
-      dynamic>?)?.map(
-          (e) =>
-      jsonConvert.convert<
-          WySearchResponseResultSongsPrivilegeChargeInfoList>(
-          e) as WySearchResponseResultSongsPrivilegeChargeInfoList).toList();
+  final List<WySearchResponseResultSongsPrivilegeChargeInfoList>?
+      chargeInfoList = (json['chargeInfoList'] as List<dynamic>?)
+          ?.map((e) => jsonConvert
+              .convert<WySearchResponseResultSongsPrivilegeChargeInfoList>(
+                  e) as WySearchResponseResultSongsPrivilegeChargeInfoList)
+          .toList();
   if (chargeInfoList != null) {
     wySearchResponseResultSongsPrivilege.chargeInfoList = chargeInfoList;
   }
@@ -930,7 +947,8 @@ Map<String, dynamic> $WySearchResponseResultSongsPrivilegeToJson(
   return data;
 }
 
-extension WySearchResponseResultSongsPrivilegeExtension on WySearchResponseResultSongsPrivilege {
+extension WySearchResponseResultSongsPrivilegeExtension
+    on WySearchResponseResultSongsPrivilege {
   WySearchResponseResultSongsPrivilege copyWith({
     int? id,
     int? fee,
@@ -991,16 +1009,19 @@ extension WySearchResponseResultSongsPrivilegeExtension on WySearchResponseResul
   }
 }
 
-WySearchResponseResultSongsPrivilegeFreeTrialPrivilege $WySearchResponseResultSongsPrivilegeFreeTrialPrivilegeFromJson(
-    Map<String, dynamic> json) {
-  final WySearchResponseResultSongsPrivilegeFreeTrialPrivilege wySearchResponseResultSongsPrivilegeFreeTrialPrivilege = WySearchResponseResultSongsPrivilegeFreeTrialPrivilege();
+WySearchResponseResultSongsPrivilegeFreeTrialPrivilege
+    $WySearchResponseResultSongsPrivilegeFreeTrialPrivilegeFromJson(
+        Map<String, dynamic> json) {
+  final WySearchResponseResultSongsPrivilegeFreeTrialPrivilege
+      wySearchResponseResultSongsPrivilegeFreeTrialPrivilege =
+      WySearchResponseResultSongsPrivilegeFreeTrialPrivilege();
   final bool? resConsumable = jsonConvert.convert<bool>(json['resConsumable']);
   if (resConsumable != null) {
     wySearchResponseResultSongsPrivilegeFreeTrialPrivilege.resConsumable =
         resConsumable;
   }
-  final bool? userConsumable = jsonConvert.convert<bool>(
-      json['userConsumable']);
+  final bool? userConsumable =
+      jsonConvert.convert<bool>(json['userConsumable']);
   if (userConsumable != null) {
     wySearchResponseResultSongsPrivilegeFreeTrialPrivilege.userConsumable =
         userConsumable;
@@ -1018,9 +1039,9 @@ WySearchResponseResultSongsPrivilegeFreeTrialPrivilege $WySearchResponseResultSo
   return wySearchResponseResultSongsPrivilegeFreeTrialPrivilege;
 }
 
-Map<String,
-    dynamic> $WySearchResponseResultSongsPrivilegeFreeTrialPrivilegeToJson(
-    WySearchResponseResultSongsPrivilegeFreeTrialPrivilege entity) {
+Map<String, dynamic>
+    $WySearchResponseResultSongsPrivilegeFreeTrialPrivilegeToJson(
+        WySearchResponseResultSongsPrivilegeFreeTrialPrivilege entity) {
   final Map<String, dynamic> data = <String, dynamic>{};
   data['resConsumable'] = entity.resConsumable;
   data['userConsumable'] = entity.userConsumable;
@@ -1029,7 +1050,8 @@ Map<String,
   return data;
 }
 
-extension WySearchResponseResultSongsPrivilegeFreeTrialPrivilegeExtension on WySearchResponseResultSongsPrivilegeFreeTrialPrivilege {
+extension WySearchResponseResultSongsPrivilegeFreeTrialPrivilegeExtension
+    on WySearchResponseResultSongsPrivilegeFreeTrialPrivilege {
   WySearchResponseResultSongsPrivilegeFreeTrialPrivilege copyWith({
     bool? resConsumable,
     bool? userConsumable,
@@ -1044,9 +1066,12 @@ extension WySearchResponseResultSongsPrivilegeFreeTrialPrivilegeExtension on WyS
   }
 }
 
-WySearchResponseResultSongsPrivilegeChargeInfoList $WySearchResponseResultSongsPrivilegeChargeInfoListFromJson(
-    Map<String, dynamic> json) {
-  final WySearchResponseResultSongsPrivilegeChargeInfoList wySearchResponseResultSongsPrivilegeChargeInfoList = WySearchResponseResultSongsPrivilegeChargeInfoList();
+WySearchResponseResultSongsPrivilegeChargeInfoList
+    $WySearchResponseResultSongsPrivilegeChargeInfoListFromJson(
+        Map<String, dynamic> json) {
+  final WySearchResponseResultSongsPrivilegeChargeInfoList
+      wySearchResponseResultSongsPrivilegeChargeInfoList =
+      WySearchResponseResultSongsPrivilegeChargeInfoList();
   final int? rate = jsonConvert.convert<int>(json['rate']);
   if (rate != null) {
     wySearchResponseResultSongsPrivilegeChargeInfoList.rate = rate;
@@ -1077,7 +1102,8 @@ Map<String, dynamic> $WySearchResponseResultSongsPrivilegeChargeInfoListToJson(
   return data;
 }
 
-extension WySearchResponseResultSongsPrivilegeChargeInfoListExtension on WySearchResponseResultSongsPrivilegeChargeInfoList {
+extension WySearchResponseResultSongsPrivilegeChargeInfoListExtension
+    on WySearchResponseResultSongsPrivilegeChargeInfoList {
   WySearchResponseResultSongsPrivilegeChargeInfoList copyWith({
     int? rate,
     dynamic chargeUrl,
